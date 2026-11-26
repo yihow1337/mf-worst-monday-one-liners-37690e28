@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local build / run output
+output/
+/tmp/
+.DS_Store
